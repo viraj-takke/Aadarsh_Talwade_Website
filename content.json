@@ -28,15 +28,11 @@
     "stats": [
       {
         "value": "२८+",
-        "label": "वर्षांची वाटचाल",
-        "0-value": "२८+",
-        "0-label": "वर्षांची वाटचाल"
+        "label": "वर्षांची वाटचाल"
       },
       {
-        "value": "३५०+",
-        "label": "सक्रिय सभासद",
-        "1-value": "५०+",
-        "1-label": "सक्रिय सभासद"
+        "value": "५०+",
+        "label": "सक्रिय सभासद"
       }
     ]
   },
@@ -53,34 +49,22 @@
       {
         "icon": "❋",
         "title": "आपुलकी",
-        "description": "माणसांना जोडणारा संवाद",
-        "0-icon": "❋",
-        "0-title": "आपुलकी",
-        "0-description": "माणसांना जोडणारा संवाद"
+        "description": "माणसांना जोडणारा संवाद"
       },
       {
         "icon": "⌂",
         "title": "ग्रामविकास",
-        "description": "गावाच्या प्रगतीचा ध्यास",
-        "1-icon": "⌂",
-        "1-title": "ग्रामविकास",
-        "1-description": "गावाच्या प्रगतीचा ध्यास"
+        "description": "गावाच्या प्रगतीचा ध्यास"
       },
       {
         "icon": "◉",
         "title": "परंपरा",
-        "description": "संस्कृतीचा अभिमान",
-        "2-icon": "◉",
-        "2-title": "परंपरा",
-        "2-description": "संस्कृतीचा अभिमान"
+        "description": "संस्कृतीचा अभिमान"
       },
       {
         "icon": "✳",
         "title": "सेवा",
-        "description": "सर्वांसाठी नि:स्वार्थ काम",
-        "3-icon": "✳",
-        "3-title": "सेवा",
-        "3-description": "सर्वांसाठी नि:स्वार्थ काम"
+        "description": "सर्वांसाठी नि:स्वार्थ काम"
       }
     ]
   },
@@ -95,36 +79,21 @@
         "title": "स्वच्छ आणि सुंदर",
         "subtitle": "आपलं तळवडे",
         "image": "https://images.unsplash.com/photo-1594708767771-a7502209ff51?auto=format&fit=crop&w=1200&q=85",
-        "alt": "हिरवाईने नटलेला गावचा परिसर",
-        "0-category": "ग्रामविकास",
-        "0-title": "स्वच्छ आणि सुंदर",
-        "0-subtitle": "आपलं तळवडे",
-        "0-image": "https://images.unsplash.com/photo-1594708767771-a7502209ff51?auto=format&fit=crop&w=1200&q=85",
-        "0-alt": "हिरवाईने नटलेला गावचा परिसर"
+        "alt": "हिरवाईने नटलेला गावचा परिसर"
       },
       {
         "category": "शिक्षण",
         "title": "विद्यार्थ्यांना",
         "subtitle": "शैक्षणिक मदत",
         "image": "https://images.unsplash.com/photo-1509099836639-18ba1795216d?auto=format&fit=crop&w=900&q=85",
-        "alt": "मुलांसाठी शैक्षणिक उपक्रम",
-        "1-category": "शिक्षण",
-        "1-title": "विद्यार्थ्यांना",
-        "1-subtitle": "शैक्षणिक मदत",
-        "1-image": "https://images.unsplash.com/photo-1509099836639-18ba1795216d?auto=format&fit=crop&w=900&q=85",
-        "1-alt": "मुलांसाठी शैक्षणिक उपक्रम"
+        "alt": "मुलांसाठी शैक्षणिक उपक्रम"
       },
       {
         "category": "समाजसेवा",
         "title": "सण आनंदाचा,",
         "subtitle": "सहकार्याचा",
         "image": "https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?auto=format&fit=crop&w=900&q=85",
-        "alt": "समाजसेवा आणि मदत उपक्रम",
-        "2-category": "समाजसेवा",
-        "2-title": "सण आनंदाचा,",
-        "2-subtitle": "सहकार्याचा",
-        "2-image": "https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?auto=format&fit=crop&w=900&q=85",
-        "2-alt": "समाजसेवा आणि मदत उपक्रम"
+        "alt": "समाजसेवा आणि मदत उपक्रम"
       }
     ]
   },
@@ -142,36 +111,21 @@
         "month": "डिसें.",
         "type": "धार्मिक कार्यक्रम",
         "title": "ग्रामदैवत यात्रोत्सव",
-        "detail": "सकाळी ८ वा. · ग्रामदैवत मंदिर परिसर",
-        "0-day": "२१",
-        "0-month": "डिसें.",
-        "0-type": "धार्मिक कार्यक्रम",
-        "0-title": "ग्रामदैवत यात्रोत्सव",
-        "0-detail": "सकाळी ८ वा. · ग्रामदैवत मंदिर परिसर"
+        "detail": "सकाळी ८ वा. · ग्रामदैवत मंदिर परिसर"
       },
       {
         "day": "२८",
         "month": "डिसें.",
         "type": "ग्रामविकास",
         "title": "गाव स्वच्छता अभियान",
-        "detail": "सकाळी ७ वा. · ग्रामपंचायत चौक",
-        "1-day": "२८",
-        "1-month": "डिसें.",
-        "1-type": "ग्रामविकास",
-        "1-title": "गाव स्वच्छता अभियान",
-        "1-detail": "सकाळी ७ वा. · ग्रामपंचायत चौक"
+        "detail": "सकाळी ७ वा. · ग्रामपंचायत चौक"
       },
       {
         "day": "०४",
         "month": "जाने.",
         "type": "सांस्कृतिक कार्यक्रम",
         "title": "वार्षिक स्नेहमेळावा",
-        "detail": "सायं. ६ वा. · जिल्हा परिषद शाळा",
-        "2-day": "०४",
-        "2-month": "जाने.",
-        "2-type": "सांस्कृतिक कार्यक्रम",
-        "2-title": "वार्षिक स्नेहमेळावा",
-        "2-detail": "सायं. ६ वा. · जिल्हा परिषद शाळा"
+        "detail": "सायं. ६ वा. · जिल्हा परिषद शाळा"
       }
     ]
   },
@@ -186,60 +140,35 @@
         "thumbnail": "https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=1100&q=85",
         "url": "https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=1800&q=90",
         "alt": "गावकऱ्यांचा एकत्रित आनंद",
-        "caption": "स्नेहमेळावा · २०२६",
-        "0-type": "photo",
-        "0-thumbnail": "https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=1100&q=85",
-        "0-url": "https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=1800&q=90",
-        "0-alt": "गावकऱ्यांचा एकत्रित आनंद",
-        "0-caption": "स्नेहमेळावा · २०२६"
+        "caption": "स्नेहमेळावा · २०२६"
       },
       {
         "type": "photo",
         "thumbnail": "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=900&q=85",
         "url": "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1800&q=90",
         "alt": "उत्सवाची सजावट",
-        "caption": "गणेशोत्सव · २०२६",
-        "1-type": "photo",
-        "1-thumbnail": "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=900&q=85",
-        "1-url": "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1800&q=90",
-        "1-alt": "उत्सवाची सजावट",
-        "1-caption": "गणेशोत्सव · २०२६"
+        "caption": "गणेशोत्सव · २०२६"
       },
       {
         "type": "photo",
         "thumbnail": "https://images.unsplash.com/photo-1509099836639-18ba1795216d?auto=format&fit=crop&w=900&q=85",
         "url": "https://images.unsplash.com/photo-1509099836639-18ba1795216d?auto=format&fit=crop&w=1800&q=90",
         "alt": "शाळेतील उपक्रम",
-        "caption": "शैक्षणिक मदत · २०२६",
-        "2-type": "photo",
-        "2-thumbnail": "https://images.unsplash.com/photo-1509099836639-18ba1795216d?auto=format&fit=crop&w=900&q=85",
-        "2-url": "https://images.unsplash.com/photo-1509099836639-18ba1795216d?auto=format&fit=crop&w=1800&q=90",
-        "2-alt": "शाळेतील उपक्रम",
-        "2-caption": "शैक्षणिक मदत · २०२६"
+        "caption": "शैक्षणिक मदत · २०२६"
       },
       {
         "type": "photo",
         "thumbnail": "https://images.unsplash.com/photo-1594708767771-a7502209ff51?auto=format&fit=crop&w=900&q=85",
         "url": "https://images.unsplash.com/photo-1594708767771-a7502209ff51?auto=format&fit=crop&w=1800&q=90",
         "alt": "हिरवाईने नटलेला निसर्ग",
-        "caption": "वृक्षारोपण · २०२५",
-        "3-type": "photo",
-        "3-thumbnail": "https://images.unsplash.com/photo-1594708767771-a7502209ff51?auto=format&fit=crop&w=900&q=85",
-        "3-url": "https://images.unsplash.com/photo-1594708767771-a7502209ff51?auto=format&fit=crop&w=1800&q=90",
-        "3-alt": "हिरवाईने नटलेला निसर्ग",
-        "3-caption": "वृक्षारोपण · २०२५"
+        "caption": "वृक्षारोपण · २०२५"
       },
       {
         "type": "video",
         "thumbnail": "https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=900&q=85",
         "url": "https://videos.pexels.com/video-files/3129595/3129595-hd_1920_1080_25fps.mp4",
         "alt": "ग्रामोत्सवाचा नमुना व्हिडिओ",
-        "caption": "ग्रामोत्सव · व्हिडिओ",
-        "4-type": "video",
-        "4-thumbnail": "https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=900&q=85",
-        "4-url": "https://videos.pexels.com/video-files/3129595/3129595-hd_1920_1080_25fps.mp4",
-        "4-alt": "ग्रामोत्सवाचा नमुना व्हिडिओ",
-        "4-caption": "ग्रामोत्सव · व्हिडिओ"
+        "caption": "ग्रामोत्सव · व्हिडिओ"
       }
     ]
   },
@@ -255,41 +184,25 @@
         "name": "श्री. अनिल पाटील",
         "role": "अध्यक्ष",
         "phone": "919876543211",
-        "symbol": "अ",
-        "0-name": "श्री. अनिल पाटील",
-        "0-role": "अध्यक्ष",
-        "0-phone": "919876543211",
-        "0-symbol": "अ"
+        "symbol": "अ"
       },
       {
         "name": "श्री. विजय शिंदे",
         "role": "उपाध्यक्ष",
         "phone": "919876543212",
-        "symbol": "वि",
-        "1-name": "श्री. विजय शिंदे",
-        "1-role": "उपाध्यक्ष",
-        "1-phone": "919876543212",
-        "1-symbol": "वि"
+        "symbol": "वि"
       },
       {
         "name": "श्री. सचिन जाधव",
         "role": "सचिव",
         "phone": "919876543213",
-        "symbol": "स",
-        "2-name": "श्री. सचिन जाधव",
-        "2-role": "सचिव",
-        "2-phone": "919876543213",
-        "2-symbol": "स"
+        "symbol": "स"
       },
       {
         "name": "श्री. अमोल कदम",
         "role": "खजिनदार",
         "phone": "919876543214",
-        "symbol": "अ",
-        "3-name": "श्री. अमोल कदम",
-        "3-role": "खजिनदार",
-        "3-phone": "919876543214",
-        "3-symbol": "अ"
+        "symbol": "अ"
       }
     ]
   },
@@ -305,15 +218,11 @@
     "incomeCategories": [
       {
         "label": "देणगी व वर्गणी",
-        "amount": 325000,
-        "0-label": "देणगी व वर्गणी",
-        "0-amount": 325000
+        "amount": 325000
       },
       {
         "label": "सांस्कृतिक उपक्रम",
-        "amount": 160000,
-        "1-label": "सांस्कृतिक उपक्रम",
-        "1-amount": 160000
+        "amount": 160000
       }
     ],
     "expenseLabel": "विकास कामांवर खर्च",
@@ -352,61 +261,37 @@
         "date": "०५ एप्रिल २०२६",
         "description": "सभासद वार्षिक वर्गणी",
         "income": 125000,
-        "expense": 0,
-        "0-date": "०५ एप्रिल २०२६",
-        "0-description": "सभासद वार्षिक वर्गणी",
-        "0-income": 125000,
-        "0-expense": 0
+        "expense": 0
       },
       {
         "date": "१४ मे २०२६",
         "description": "ग्रामस्वच्छता व कचरा व्यवस्थापन",
         "income": 0,
-        "expense": 45000,
-        "1-date": "१४ मे २०२६",
-        "1-description": "ग्रामस्वच्छता व कचरा व्यवस्थापन",
-        "1-income": 0,
-        "1-expense": 45000
+        "expense": 45000
       },
       {
         "date": "०२ जुलै २०२६",
         "description": "हितचिंतकांकडून देणगी",
         "income": 200000,
-        "expense": 0,
-        "2-date": "०२ जुलै २०२६",
-        "2-description": "हितचिंतकांकडून देणगी",
-        "2-income": 200000,
-        "2-expense": 0
+        "expense": 0
       },
       {
         "date": "१५ ऑगस्ट २०२६",
         "description": "स्वातंत्र्यदिन व सांस्कृतिक कार्यक्रम",
         "income": 0,
-        "expense": 38000,
-        "3-date": "१५ ऑगस्ट २०२६",
-        "3-description": "स्वातंत्र्यदिन व सांस्कृतिक कार्यक्रम",
-        "3-income": 0,
-        "3-expense": 38000
+        "expense": 38000
       },
       {
         "date": "०३ ऑक्टोबर २०२६",
         "description": "सार्वजनिक पाणपोई दुरुस्ती",
         "income": 0,
-        "expense": 72000,
-        "4-date": "०३ ऑक्टोबर २०२६",
-        "4-description": "सार्वजनिक पाणपोई दुरुस्ती",
-        "4-income": 0,
-        "4-expense": 72000
+        "expense": 72000
       },
       {
         "date": "२६ नोव्हेंबर २०२६",
         "description": "इतर देणग्या व व्याज",
         "income": 160000,
-        "expense": 0,
-        "5-date": "२६ नोव्हेंबर २०२६",
-        "5-description": "इतर देणग्या व व्याज",
-        "5-income": 160000,
-        "5-expense": 0
+        "expense": 0
       }
     ]
   },
