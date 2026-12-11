@@ -1,0 +1,72 @@
+{
+  "site": {
+    "name": "आदर्श तळवडे ग्रामस्थ मंडळ, मुंबई",
+    "subtitle": "ग्रामस्थ मंडळ · स्थापना १९९८",
+    "copyrightYear": "२०२६",
+    "announcement": "ग्रामदैवत यात्रोत्सव — रविवार, २१ डिसेंबर २०२६",
+    "announcementLinkLabel": "सविस्तर वाचा",
+    "whatsappNumber": "918692914030",
+    "email": "virajtakke24@gmail.com",
+    "nav": {"about":"मंडळाविषयी","activities":"उपक्रम","events":"कार्यक्रम","gallery":"गॅलरी","reports":"आर्थिक अहवाल","join":"सभासद व्हा"}
+  },
+  "hero": {
+    "image":"assets/talwade-hero.jpg",
+    "eyebrow":"आपलं गाव · आपली माणसं · आपली जबाबदारी",
+    "titleLine1":"एकजुटीतून घडवूया",
+    "titleLine2":"समृद्ध तळवडे",
+    "body":"गावाची परंपरा जपत, नव्या पिढीसाठी सुंदर भविष्य घडवण्याचा आपला सामूहिक प्रवास.",
+    "primaryLabel":"मंडळाविषयी",
+    "secondaryLabel":"आमचे उपक्रम पाहा",
+    "note":"सहकार्य · सेवा · संस्कार",
+    "stats":[{"value":"२८+","label":"वर्षांची वाटचाल"},{"value":"३५०+","label":"सक्रिय सभासद"},{"value":"४२","label":"पूर्ण झालेले उपक्रम"}]
+  },
+  "about": {
+    "kicker":"आमची ओळख","titleLine1":"गावासाठी एकत्र,","titleLine2":"उद्याच्या वाटेवर.",
+    "paragraphs":["आदर्श तळवडे ग्रामस्थ मंडळ म्हणजे केवळ संस्था नाही — ही आपल्या मातीशी जोडलेली माणसं आणि गावाच्या भल्यासाठी एकत्र आलेली ताकद आहे.","सामाजिक, सांस्कृतिक आणि विकासात्मक उपक्रमांतून तळवडे अधिक सक्षम, स्वच्छ आणि आनंदी बनवण्याचा आमचा प्रयत्न सुरू आहे."],
+    "linkLabel":"आमच्या कार्यकारिणीला भेटा",
+    "values":[{"icon":"❋","title":"आपुलकी","description":"माणसांना जोडणारा संवाद"},{"icon":"⌂","title":"ग्रामविकास","description":"गावाच्या प्रगतीचा ध्यास"},{"icon":"◉","title":"परंपरा","description":"संस्कृतीचा अभिमान"},{"icon":"✳","title":"सेवा","description":"सर्वांसाठी नि:स्वार्थ काम"}]
+  },
+  "activities": {
+    "kicker":"गावासाठी चाललेलं काम","titleLine1":"उपक्रम जे","titleLine2":"बदल घडवतात.","linkLabel":"सर्व उपक्रम",
+    "items":[
+      {"category":"ग्रामविकास","title":"स्वच्छ आणि सुंदर","subtitle":"आपलं तळवडे","image":"https://images.unsplash.com/photo-1594708767771-a7502209ff51?auto=format&fit=crop&w=1200&q=85","alt":"हिरवाईने नटलेला गावचा परिसर"},
+      {"category":"शिक्षण","title":"विद्यार्थ्यांना","subtitle":"शैक्षणिक मदत","image":"https://images.unsplash.com/photo-1509099836639-18ba1795216d?auto=format&fit=crop&w=900&q=85","alt":"मुलांसाठी शैक्षणिक उपक्रम"},
+      {"category":"समाजसेवा","title":"सण आनंदाचा,","subtitle":"सहकार्याचा","image":"https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?auto=format&fit=crop&w=900&q=85","alt":"समाजसेवा आणि मदत उपक्रम"}
+    ]
+  },
+  "events": {
+    "kicker":"कॅलेंडरमध्ये नोंद करा","titleLine1":"गावच्या","titleLine2":"घडामोडी.","caption":"आपल्या भेटीची आतुरता आहे.",
+    "quote":"गावाची ओळख त्याच्या माणसांतून घडते.","attribution":"— आदर्श तळवडे ग्रामस्थ मंडळ","joinLabel":"आपणही सहभागी व्हा",
+    "items":[
+      {"day":"२१","month":"डिसें.","type":"धार्मिक कार्यक्रम","title":"ग्रामदैवत यात्रोत्सव","detail":"सकाळी ८ वा. · ग्रामदैवत मंदिर परिसर"},
+      {"day":"२८","month":"डिसें.","type":"ग्रामविकास","title":"गाव स्वच्छता अभियान","detail":"सकाळी ७ वा. · ग्रामपंचायत चौक"},
+      {"day":"०४","month":"जाने.","type":"सांस्कृतिक कार्यक्रम","title":"वार्षिक स्नेहमेळावा","detail":"सायं. ६ वा. · जिल्हा परिषद शाळा"}
+    ]
+  },
+  "gallery": {
+    "kicker":"आठवणींचा ठेवा","titleLine1":"आपल्या","titleLine2":"आठवणी.","moreLabel":"आणखी पाहा",
+    "items":[
+      {"type":"photo","thumbnail":"https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=1100&q=85","url":"https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=1800&q=90","alt":"गावकऱ्यांचा एकत्रित आनंद","caption":"स्नेहमेळावा · २०२६"},
+      {"type":"photo","thumbnail":"https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=900&q=85","url":"https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1800&q=90","alt":"उत्सवाची सजावट","caption":"गणेशोत्सव · २०२६"},
+      {"type":"photo","thumbnail":"https://images.unsplash.com/photo-1509099836639-18ba1795216d?auto=format&fit=crop&w=900&q=85","url":"https://images.unsplash.com/photo-1509099836639-18ba1795216d?auto=format&fit=crop&w=1800&q=90","alt":"शाळेतील उपक्रम","caption":"शैक्षणिक मदत · २०२६"},
+      {"type":"photo","thumbnail":"https://images.unsplash.com/photo-1594708767771-a7502209ff51?auto=format&fit=crop&w=900&q=85","url":"https://images.unsplash.com/photo-1594708767771-a7502209ff51?auto=format&fit=crop&w=1800&q=90","alt":"हिरवाईने नटलेला निसर्ग","caption":"वृक्षारोपण · २०२५"},
+      {"type":"video","thumbnail":"https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=900&q=85","url":"https://videos.pexels.com/video-files/3129595/3129595-hd_1920_1080_25fps.mp4","alt":"ग्रामोत्सवाचा नमुना व्हिडिओ","caption":"ग्रामोत्सव · व्हिडिओ"}
+    ]
+  },
+  "committee": {
+    "kicker":"आपली कार्यकारिणी","term":"२०२६ — २७","titleLine1":"गावाच्या सेवेत","titleLine2":"सदैव.","caption":"आपल्या विश्वासाने, आपल्या गावासाठी.","contactLabel":"संपर्क",
+    "members":[{"name":"श्री. अनिल पाटील","role":"अध्यक्ष","phone":"919876543211","symbol":"अ"},{"name":"श्री. विजय शिंदे","role":"उपाध्यक्ष","phone":"919876543212","symbol":"वि"},{"name":"श्री. सचिन जाधव","role":"सचिव","phone":"919876543213","symbol":"स"},{"name":"श्री. अमोल कदम","role":"खजिनदार","phone":"919876543214","symbol":"अ"}]
+  },
+  "finance": {
+    "kicker":"पारदर्शक कारभार","year":"२०२६ — २७","titleLine1":"आपला निधी,","titleLine2":"गावाची प्रगती.","intro":"सभासद आणि देणगीदारांच्या विश्वासाचा आदर. प्रत्येक रुपयाचा हिशेब पारदर्शकपणे आपल्या समोर.",
+    "incomeTotalLabel":"एकूण जमा निधी","yearPrefix":"आर्थिक वर्ष","currentLabel":"अद्ययावत","incomeCategories":[{"label":"देणगी व वर्गणी","amount":325000},{"label":"सांस्कृतिक उपक्रम","amount":160000}],
+    "expenseLabel":"विकास कामांवर खर्च","reportLink":"आर्थिक अहवाल पाहा","detailLink":"सविस्तर जमा-खर्च पाहा","note":"आकडे नमुना आहेत. मंडळाने अद्ययावत आकडे भरावेत.",
+    "chart":[35,55,44,73,58,90,67,80],"chartLabels":["जाने.","मार्च","मे","जुलै","सप्टें.","नोव्हें."],
+    "ledgerTitle":"जमा आणि खर्चाचा तपशील","ledgerIntro":"मंडळाच्या निधीचा गावासाठी झालेला विनियोग.","ledgerNote":"ही माहिती नमुना स्वरूपात दिली आहे. मंडळाने प्रत्यक्ष पावत्या, बँक विवरण आणि मंजूर जमा-खर्चानुसार प्रत्येक नोंद अद्ययावत करावी.","dateHeader":"दिनांक","descriptionHeader":"तपशील","incomeHeader":"जमा","expenseHeader":"खर्च","totalLabel":"एकूण","treasurerNote":"अधिक माहितीसाठी मंडळाच्या खजिनदारांशी संपर्क साधा.",
+    "ledger":[{"date":"०५ एप्रिल २०२६","description":"सभासद वार्षिक वर्गणी","income":125000,"expense":0},{"date":"१४ मे २०२६","description":"ग्रामस्वच्छता व कचरा व्यवस्थापन","income":0,"expense":45000},{"date":"०२ जुलै २०२६","description":"हितचिंतकांकडून देणगी","income":200000,"expense":0},{"date":"१५ ऑगस्ट २०२६","description":"स्वातंत्र्यदिन व सांस्कृतिक कार्यक्रम","income":0,"expense":38000},{"date":"०३ ऑक्टोबर २०२६","description":"सार्वजनिक पाणपोई दुरुस्ती","income":0,"expense":72000},{"date":"२६ नोव्हेंबर २०२६","description":"इतर देणग्या व व्याज","income":160000,"expense":0}]
+  },
+  "birthday": {"kicker":"आजचा आनंदाचा दिवस","titleLine1":"वाढदिवसाच्या","titleLine2":"मनःपूर्वक शुभेच्छा!","message":"आपल्या सर्व सभासदांना वाढदिवसाच्या मनःपूर्वक शुभेच्छा!","button":"शुभेच्छा पाठवा","members":[]},
+  "join": {"kicker":"आजच जोडा आपलं नातं","titleLine1":"तुमची साथ,","titleLine2":"आमची ताकद.","body":"तळवड्याच्या प्रगतीसाठी तुमचा वेळ, तुमच्या कल्पना आणि तुमची आपुलकी महत्त्वाची आहे.","whatsappLabel":"WhatsApp वर संपर्क करा","whatsappHint":"आपण बोलूया"},
+  "registration": {"title":"सभासद नोंदणी","requiredHint":"* आवश्यक माहिती","nameLabel":"पूर्ण नाव *","namePlaceholder":"तुमचे नाव","phoneLabel":"मोबाईल क्रमांक *","phonePlaceholder":"१० अंकी क्रमांक","birthLabel":"जन्मतारीख","addressLabel":"गावातील पत्ता","addressPlaceholder":"आळी / वाडी / परिसर","interestLabel":"तुम्हाला कशात सहभागी व्हायला आवडेल? *","selectPlaceholder":"एक पर्याय निवडा","options":["ग्रामविकास","सांस्कृतिक कार्यक्रम","शिक्षण व युवक","समाजसेवा","इतर"],"submitLabel":"नोंदणी पाठवा","privacyNote":"तुमची माहिती मंडळाकडे सुरक्षित राहील."},
+  "footer": {"tagline":"गावाच्या विकासासाठी,\nमाणसांच्या एकोप्यासाठी.","signature":"एकजुटीतून समृद्धीकडे"}
+}

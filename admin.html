@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="mr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173b2b">
+  <meta name="robots" content="noindex,nofollow">
+  <title>व्यवस्थापक | आदर्श तळवडे ग्रामस्थ मंडळ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="admin.css">
+  <link rel="stylesheet" href="admin-cms.css">
+</head>
+<body>
+  <header><a class="brand" href="index.html"><span class="seal">❋</span><span><strong>आदर्श तळवडे</strong><small>ग्रामस्थ मंडळ · व्यवस्थापन</small></span></a><a class="home-link" href="index.html">संकेतस्थळ पाहा ↗</a></header>
+  <main>
+    <div class="eyebrow">सामग्री व्यवस्थापन</div>
+    <h1>संपूर्ण संकेतस्थळ<br><em>अद्ययावत करा.</em></h1>
+    <p class="lede">मुख्यपृष्ठावरील मजकूर, उपक्रम, कार्यक्रम, गॅलरी, कार्यकारिणी, आर्थिक अहवाल आणि नोंदणी तपशील बदला. localhost वर बदल संगणकातील फाइलमध्ये जतन होतील; प्रकाशित साइटवर ते GitHub मध्ये नोंदवले जातील.</p>
+    <section class="connect-panel">
+      <div class="panel-title"><span class="step">१</span><div><h2>GitHub repository जोडा</h2><p>तुमच्या संकेतस्थळाचा GitHub मालक आणि repository नाव द्या.</p></div></div>
+      <form id="connect-form">
+        <div class="repo-fields"><label>मालक / संस्था<input name="owner" autocomplete="username" placeholder="उदा. virajtakke24" required></label><label>Repository<input name="repo" placeholder="उदा. talwade-mandal" required></label><label>मुख्य शाखा<input name="branch" value="main" required></label></div>
+        <label>GitHub fine-grained access token<input name="token" type="password" autocomplete="off" placeholder="github_pat_…" required></label>
+        <p class="token-help">Token फक्त या ब्राउझर सत्रात वापरला जातो. तो साइटमध्ये जतन होत नाही. त्याला फक्त या repository साठी <strong>Contents: Read and write</strong> अधिकार द्या.</p>
+        <button class="button primary" type="submit">सध्याची माहिती उघडा <span>→</span></button>
+      </form>
+      <button class="button secondary local-edit" id="local-edit" type="button">GitHub commit न करता या संगणकावर संपादन करा <span>→</span></button>
+    </section>
+    <section class="editor-panel" id="editor-panel" hidden>
+      <div class="panel-title"><span class="step">२</span><div><h2>संकेतस्थळातील माहिती बदला</h2><p id="editor-description">प्रत्येक विभाग उघडून मजकूर आणि याद्या संपादित करा.</p></div></div>
+      <form id="editor-form">
+        <div id="editor-sections"></div>
+        <div class="save-row"><p id="save-help-text">बदल GitHub मध्ये नोंदवून Netlify वर प्रकाशित होतील.</p><button class="button primary" type="submit">बदल जतन करा <span>↗</span></button></div>
+      </form>
+    </section>
+    <div class="status" id="status" role="status" aria-live="polite"></div>
+    <p class="privacy-note">व्यवस्थापन पानाचा पत्ता फक्त विश्वासू संपादकांसोबत शेअर करा. प्रत्येक संपादकाला repository लिहिण्याची परवानगी असलेला स्वतःचा token वापरावा लागेल.</p>
+  </main>
+  <script src="admin.js"></script>
+</body>
+</html>
