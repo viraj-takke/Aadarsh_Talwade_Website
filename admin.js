@@ -58,8 +58,8 @@ const safe=value=>String(value??"").replace(/[&<>"']/g,char=>({"&":"&amp;","<":"
 const getPath=(object,path)=>path.split(".").reduce((value,key)=>value?.[key],object);
 const setPath=(object,path,value)=>{const keys=path.split("."),last=keys.pop();const parent=keys.reduce((target,key)=>target[key],object);parent[last]=value};
 const inputId=(path,key="")=>`f-${`${path}-${key}`.replace(/[^a-zA-Z0-9_-]/g,"-")}`;
-const fieldControl=(path,key,label,type,value)=>{
-  const id=inputId(path,key),isTextarea=type==="textarea";
+const fieldControl=(path,key,label,type,value,idKey=key)=>{
+  const id=inputId(path,idKey),isTextarea=type==="textarea";
   let input;
   if(type==="select")input=`<select id="${id}" data-path="${path}" data-key="${key}"><option value="photo" ${value==="photo"?"selected":""}>छायाचित्र</option><option value="video" ${value==="video"?"selected":""}>व्हिडिओ</option></select>`;
   else if(isTextarea)input=`<textarea id="${id}" data-path="${path}" data-key="${key}" rows="3">${safe(value)}</textarea>`;
@@ -70,7 +70,7 @@ const fieldControl=(path,key,label,type,value)=>{
 function renderCollection(collection){
   const entries=getPath(contentData,collection.path)||[];
   const cards=entries.map((entry,index)=>{
-    const inputs=collection.fields.map(([key,label,type])=>fieldControl(collection.path,`${index}-${key}`,label,type||"text",typeof entry==="object"?entry[key]:entry)).join("");
+    const inputs=collection.fields.map(([key,label,type])=>fieldControl(collection.path,key,label,type||"text",typeof entry==="object"?entry[key]:entry,`${index}-${key}`)).join("");
     return `<article class="collection-card" data-collection="${collection.path}" data-index="${index}"><div class="collection-head"><strong>${safe(collection.title)} ${String(index+1).padStart(2,"०")}</strong><button class="remove-item" type="button" data-remove="${collection.path}" data-index="${index}">काढून टाका ×</button></div><div class="collection-fields">${inputs}</div></article>`;
   }).join("");
   return `<div class="collection-block"><div class="collection-title"><div><h4>${safe(collection.title)}</h4><small>${entries.length} नोंदी</small></div><button type="button" class="button secondary" data-add="${collection.path}">＋ नोंद जोडा</button></div><div class="collection-list" data-list="${collection.path}">${cards}</div></div>`;
