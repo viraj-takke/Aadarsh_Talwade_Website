@@ -85,6 +85,7 @@ function renderEditor(){
 }
 
 localEditButton.addEventListener("click",async()=>{
+  if(!localMode){setStatus("प्रकाशित संकेतस्थळावर संपादनासाठी GitHub repository जोडा.","error");return}
   localEditButton.disabled=true;setStatus("या संगणकातील content.json उघडत आहोत…");
   try{const response=await fetch("content.json",{cache:"no-store"});if(!response.ok)throw new Error("content.json फाइल सापडली नाही.");contentData=await response.json();session={mode:"local"};fileSha=null;renderEditor();editorPanel.hidden=false;document.querySelector("#editor-description").textContent="प्रत्येक विभाग उघडून स्थानिक संकेतस्थळातील माहिती संपादित करा.";document.querySelector("#save-help-text").textContent="जतन केल्यावर बदल या फोल्डरमधील content.json मध्ये लिहिले जातील. मुख्यपृष्ठ refresh करून ते पाहा.";setStatus("स्थानिक संपादन सुरू आहे. जतन केल्यावर बदल याच फोल्डरमधील content.json मध्ये लिहिले जातील.","success");editorPanel.scrollIntoView({behavior:"smooth",block:"start"})}
   catch(error){setStatus(error.message||"स्थानिक माहिती उघडता आली नाही.","error")}finally{localEditButton.disabled=false}
@@ -128,9 +129,10 @@ editorForm.addEventListener("submit",async event=>{
   const button=editorForm.querySelector('button[type="submit"]');button.disabled=true;setStatus("सर्व बदल GitHub मध्ये जतन करत आहोत…");
   try{const updated=collectEditor();
     if(session.mode==="local"){
+      if(!localMode)throw new Error("स्थानिक संपादन फक्त localhost वर उपलब्ध आहे. प्रकाशित संकेतस्थळासाठी GitHub repository जोडा आणि माहिती उघडा.");
       setStatus("बदल या संगणकातील content.json मध्ये जतन करत आहोत…");
       const response=await fetch("/__save-content",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(updated)});
-      const result=await response.json();if(!response.ok)throw new Error(result.error||"स्थानिक फाइल जतन करता आली नाही.");contentData=updated;renderEditor();setStatus("बदल content.json मध्ये जतन झाले. मुख्यपृष्ठ refresh केल्यावर ते दिसतील.","success");
+      let result;try{result=await response.json()}catch(_){throw new Error("स्थानिक जतन सेवा प्रतिसाद देत नाही. localhost वर preview-server.mjs चालू ठेवा.")}if(!response.ok)throw new Error(result.error||"स्थानिक फाइल जतन करता आली नाही.");contentData=updated;renderEditor();setStatus("बदल content.json मध्ये जतन झाले. मुख्यपृष्ठ refresh केल्यावर ते दिसतील.","success");
     }else{
       const payload={message:"संकेतस्थळाची माहिती अद्ययावत",content:encodeBase64(`${JSON.stringify(updated,null,2)}\n`),sha:fileSha,branch:session.branch};const response=await fetch(`${apiURL()}?ref=${encodeURIComponent(session.branch)}`.split("?")[0],{method:"PUT",headers:{...headers(),"Content-Type":"application/json"},body:JSON.stringify(payload)});if(!response.ok)throw new Error(await errorFrom(response));const result=await response.json();contentData=updated;fileSha=result.content.sha;renderEditor();setStatus("संपूर्ण माहिती GitHub मध्ये जतन झाली. Netlify आता नवी आवृत्ती प्रकाशित करत आहे.","success");
     }
